@@ -1,0 +1,60 @@
+F:\c#\the_project\Bl\bin\Debug\net8.0\Bl.deps.json
+F:\c#\the_project\Bl\bin\Debug\net8.0\Bl.dll
+F:\c#\the_project\Bl\bin\Debug\net8.0\Bl.pdb
+F:\c#\the_project\Bl\bin\Debug\net8.0\Dal.dll
+F:\c#\the_project\Bl\bin\Debug\net8.0\Dal.pdb
+F:\c#\the_project\Bl\obj\Debug\net8.0\Bl.csproj.AssemblyReference.cache
+F:\c#\the_project\Bl\obj\Debug\net8.0\Bl.GeneratedMSBuildEditorConfig.editorconfig
+F:\c#\the_project\Bl\obj\Debug\net8.0\Bl.AssemblyInfoInputs.cache
+F:\c#\the_project\Bl\obj\Debug\net8.0\Bl.AssemblyInfo.cs
+F:\c#\the_project\Bl\obj\Debug\net8.0\Bl.csproj.CoreCompileInputs.cache
+F:\c#\the_project\Bl\obj\Debug\net8.0\Bl.csproj.Up2Date
+F:\c#\the_project\Bl\obj\Debug\net8.0\Bl.dll
+F:\c#\the_project\Bl\obj\Debug\net8.0\refint\Bl.dll
+F:\c#\the_project\Bl\obj\Debug\net8.0\Bl.pdb
+F:\c#\the_project\Bl\obj\Debug\net8.0\ref\Bl.dll
+G:\c#\‏‏the_project - עותק\Bl\bin\Debug\net8.0\Bl.deps.json
+G:\c#\‏‏the_project - עותק\Bl\bin\Debug\net8.0\Bl.dll
+G:\c#\‏‏the_project - עותק\Bl\bin\Debug\net8.0\Bl.pdb
+G:\c#\‏‏the_project - עותק\Bl\bin\Debug\net8.0\Dal.dll
+G:\c#\‏‏the_project - עותק\Bl\bin\Debug\net8.0\Dal.pdb
+G:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.csproj.AssemblyReference.cache
+G:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.GeneratedMSBuildEditorConfig.editorconfig
+G:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.AssemblyInfoInputs.cache
+G:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.AssemblyInfo.cs
+G:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.csproj.CoreCompileInputs.cache
+G:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.csproj.Up2Date
+G:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.dll
+G:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\refint\Bl.dll
+G:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.pdb
+G:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\ref\Bl.dll
+F:\c#\‏‏the_project - עותק\Bl\bin\Debug\net8.0\Bl.deps.json
+F:\c#\‏‏the_project - עותק\Bl\bin\Debug\net8.0\Bl.dll
+F:\c#\‏‏the_project - עותק\Bl\bin\Debug\net8.0\Bl.pdb
+F:\c#\‏‏the_project - עותק\Bl\bin\Debug\net8.0\Dal.dll
+F:\c#\‏‏the_project - עותק\Bl\bin\Debug\net8.0\Dal.pdb
+F:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.csproj.AssemblyReference.cache
+F:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.GeneratedMSBuildEditorConfig.editorconfig
+F:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.AssemblyInfoInputs.cache
+F:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.AssemblyInfo.cs
+F:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.csproj.CoreCompileInputs.cache
+F:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.csproj.Up2Date
+F:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.dll
+F:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\refint\Bl.dll
+F:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\Bl.pdb
+F:\c#\‏‏the_project - עותק\Bl\obj\Debug\net8.0\ref\Bl.dll
+G:\c#\Meteorological_Service\Bl\obj\Debug\net8.0\Bl.csproj.AssemblyReference.cache
+G:\c#\Meteorological_Service\Bl\obj\Debug\net8.0\Bl.GeneratedMSBuildEditorConfig.editorconfig
+G:\c#\Meteorological_Service\Bl\obj\Debug\net8.0\Bl.AssemblyInfoInputs.cache
+G:\c#\Meteorological_Service\Bl\obj\Debug\net8.0\Bl.AssemblyInfo.cs
+G:\c#\Meteorological_Service\Bl\obj\Debug\net8.0\Bl.csproj.CoreCompileInputs.cache
+G:\c#\Meteorological_Service\Bl\obj\Debug\net8.0\Bl.dll
+G:\c#\Meteorological_Service\Bl\obj\Debug\net8.0\refint\Bl.dll
+G:\c#\Meteorological_Service\Bl\obj\Debug\net8.0\Bl.pdb
+G:\c#\Meteorological_Service\Bl\bin\Debug\net8.0\Bl.deps.json
+G:\c#\Meteorological_Service\Bl\bin\Debug\net8.0\Bl.dll
+G:\c#\Meteorological_Service\Bl\bin\Debug\net8.0\Bl.pdb
+G:\c#\Meteorological_Service\Bl\bin\Debug\net8.0\Dal.dll
+G:\c#\Meteorological_Service\Bl\bin\Debug\net8.0\Dal.pdb
+G:\c#\Meteorological_Service\Bl\obj\Debug\net8.0\Bl.csproj.Up2Date
+G:\c#\Meteorological_Service\Bl\obj\Debug\net8.0\ref\Bl.dll

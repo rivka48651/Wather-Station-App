@@ -1,0 +1,945 @@
+M:\Project\Project\bin\Debug\net8.0\Project.exe
+M:\Project\Project\bin\Debug\net8.0\Project.deps.json
+M:\Project\Project\bin\Debug\net8.0\Project.runtimeconfig.json
+M:\Project\Project\bin\Debug\net8.0\Project.dll
+M:\Project\Project\bin\Debug\net8.0\Project.pdb
+M:\Project\Project\obj\Debug\net8.0\Project.GeneratedMSBuildEditorConfig.editorconfig
+M:\Project\Project\obj\Debug\net8.0\Project.AssemblyInfoInputs.cache
+M:\Project\Project\obj\Debug\net8.0\Project.AssemblyInfo.cs
+M:\Project\Project\obj\Debug\net8.0\Project.csproj.CoreCompileInputs.cache
+M:\Project\Project\obj\Debug\net8.0\Project.dll
+M:\Project\Project\obj\Debug\net8.0\refint\Project.dll
+M:\Project\Project\obj\Debug\net8.0\Project.pdb
+M:\Project\Project\obj\Debug\net8.0\Project.genruntimeconfig.cache
+M:\Project\Project\obj\Debug\net8.0\ref\Project.dll
+M:\Project\Project\bin\Debug\net8.0\Humanizer.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+M:\Project\Project\bin\Debug\net8.0\Mono.TextTemplating.dll
+M:\Project\Project\bin\Debug\net8.0\System.CodeDom.dll
+M:\Project\Project\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+M:\Project\Project\bin\Debug\net8.0\System.Composition.Convention.dll
+M:\Project\Project\bin\Debug\net8.0\System.Composition.Hosting.dll
+M:\Project\Project\bin\Debug\net8.0\System.Composition.Runtime.dll
+M:\Project\Project\bin\Debug\net8.0\System.Composition.TypedParts.dll
+M:\Project\Project\bin\Debug\net8.0\System.IO.Pipelines.dll
+M:\Project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+M:\Project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+M:\Project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+M:\Project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+M:\Project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+M:\Project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+M:\Project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+M:\Project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+M:\Project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+M:\Project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+M:\Project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+M:\Project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+M:\Project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+M:\Project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\Project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\Project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\Project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\Project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\Project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\Project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\Project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\Project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\Project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\Project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\Project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\Project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\Project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\Project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\Project\Project\obj\Debug\net8.0\Project.csproj.Up2Date
+M:\Project\Project\bin\Debug\net8.0\Azure.Core.dll
+M:\Project\Project\bin\Debug\net8.0\Azure.Identity.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+M:\Project\Project\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+M:\Project\Project\bin\Debug\net8.0\System.ClientModel.dll
+M:\Project\Project\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+M:\Project\Project\bin\Debug\net8.0\System.Drawing.Common.dll
+M:\Project\Project\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+M:\Project\Project\bin\Debug\net8.0\System.Memory.Data.dll
+M:\Project\Project\bin\Debug\net8.0\System.Runtime.Caching.dll
+M:\Project\Project\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+M:\Project\Project\bin\Debug\net8.0\System.Security.Permissions.dll
+M:\Project\Project\bin\Debug\net8.0\System.Windows.Extensions.dll
+M:\Project\Project\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+M:\Project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+M:\Project\Project\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+M:\Project\Project\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+M:\Project\Project\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+M:\Project\Project\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+M:\Project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+M:\Project\Project\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+M:\Project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+M:\Project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+M:\Project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+M:\Project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+M:\Project\Project\bin\Debug\net8.0\Bl.dll
+M:\Project\Project\bin\Debug\net8.0\Dall.dll
+M:\Project\Project\bin\Debug\net8.0\Bl.pdb
+M:\Project\Project\bin\Debug\net8.0\Dall.pdb
+M:\Project\Project\obj\Debug\net8.0\Project.csproj.AssemblyReference.cache
+M:\c#\the_project\Project\bin\Debug\net8.0\Project.exe
+M:\c#\the_project\Project\bin\Debug\net8.0\Project.deps.json
+M:\c#\the_project\Project\bin\Debug\net8.0\Project.runtimeconfig.json
+M:\c#\the_project\Project\bin\Debug\net8.0\Project.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Project.pdb
+M:\c#\the_project\Project\bin\Debug\net8.0\Azure.Core.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Azure.Identity.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Humanizer.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Mono.TextTemplating.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.ClientModel.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.CodeDom.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.Convention.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.Hosting.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.Runtime.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.TypedParts.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.Drawing.Common.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.IO.Pipelines.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.Memory.Data.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.Runtime.Caching.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.Security.Permissions.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\System.Windows.Extensions.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Bl.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Dal.dll
+M:\c#\the_project\Project\bin\Debug\net8.0\Bl.pdb
+M:\c#\the_project\Project\bin\Debug\net8.0\Dal.pdb
+M:\c#\the_project\Project\obj\Debug\net8.0\Project.csproj.AssemblyReference.cache
+M:\c#\the_project\Project\obj\Debug\net8.0\Project.GeneratedMSBuildEditorConfig.editorconfig
+M:\c#\the_project\Project\obj\Debug\net8.0\Project.AssemblyInfoInputs.cache
+M:\c#\the_project\Project\obj\Debug\net8.0\Project.AssemblyInfo.cs
+M:\c#\the_project\Project\obj\Debug\net8.0\Project.csproj.CoreCompileInputs.cache
+M:\c#\the_project\Project\obj\Debug\net8.0\Project.csproj.Up2Date
+M:\c#\the_project\Project\obj\Debug\net8.0\Project.dll
+M:\c#\the_project\Project\obj\Debug\net8.0\refint\Project.dll
+M:\c#\the_project\Project\obj\Debug\net8.0\Project.pdb
+M:\c#\the_project\Project\obj\Debug\net8.0\Project.genruntimeconfig.cache
+M:\c#\the_project\Project\obj\Debug\net8.0\ref\Project.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Project.exe
+G:\c#\the_project\Project\bin\Debug\net8.0\Project.deps.json
+G:\c#\the_project\Project\bin\Debug\net8.0\Project.runtimeconfig.json
+G:\c#\the_project\Project\bin\Debug\net8.0\Project.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Project.pdb
+G:\c#\the_project\Project\bin\Debug\net8.0\Azure.Core.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Azure.Identity.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Humanizer.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Mono.TextTemplating.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.ClientModel.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.CodeDom.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.Convention.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.Hosting.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.Runtime.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.TypedParts.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.Drawing.Common.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.IO.Pipelines.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.Memory.Data.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.Runtime.Caching.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.Security.Permissions.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\System.Windows.Extensions.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Bl.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Dal.dll
+G:\c#\the_project\Project\bin\Debug\net8.0\Bl.pdb
+G:\c#\the_project\Project\bin\Debug\net8.0\Dal.pdb
+G:\c#\the_project\Project\obj\Debug\net8.0\Project.csproj.AssemblyReference.cache
+G:\c#\the_project\Project\obj\Debug\net8.0\Project.GeneratedMSBuildEditorConfig.editorconfig
+G:\c#\the_project\Project\obj\Debug\net8.0\Project.AssemblyInfoInputs.cache
+G:\c#\the_project\Project\obj\Debug\net8.0\Project.AssemblyInfo.cs
+G:\c#\the_project\Project\obj\Debug\net8.0\Project.csproj.CoreCompileInputs.cache
+G:\c#\the_project\Project\obj\Debug\net8.0\Project.csproj.Up2Date
+G:\c#\the_project\Project\obj\Debug\net8.0\Project.dll
+G:\c#\the_project\Project\obj\Debug\net8.0\refint\Project.dll
+G:\c#\the_project\Project\obj\Debug\net8.0\Project.pdb
+G:\c#\the_project\Project\obj\Debug\net8.0\Project.genruntimeconfig.cache
+G:\c#\the_project\Project\obj\Debug\net8.0\ref\Project.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Project.exe
+F:\c#\the_project\Project\bin\Debug\net8.0\Project.deps.json
+F:\c#\the_project\Project\bin\Debug\net8.0\Project.runtimeconfig.json
+F:\c#\the_project\Project\bin\Debug\net8.0\Project.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Project.pdb
+F:\c#\the_project\Project\bin\Debug\net8.0\Azure.Core.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Azure.Identity.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Humanizer.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.ClientModel.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.CodeDom.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.Convention.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.Hosting.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.Runtime.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.TypedParts.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.IO.Pipelines.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.Memory.Data.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Bl.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Dal.dll
+F:\c#\the_project\Project\bin\Debug\net8.0\Bl.pdb
+F:\c#\the_project\Project\bin\Debug\net8.0\Dal.pdb
+F:\c#\the_project\Project\obj\Debug\net8.0\Project.csproj.AssemblyReference.cache
+F:\c#\the_project\Project\obj\Debug\net8.0\Project.GeneratedMSBuildEditorConfig.editorconfig
+F:\c#\the_project\Project\obj\Debug\net8.0\Project.AssemblyInfoInputs.cache
+F:\c#\the_project\Project\obj\Debug\net8.0\Project.AssemblyInfo.cs
+F:\c#\the_project\Project\obj\Debug\net8.0\Project.csproj.CoreCompileInputs.cache
+F:\c#\the_project\Project\obj\Debug\net8.0\Project.csproj.Up2Date
+F:\c#\the_project\Project\obj\Debug\net8.0\Project.dll
+F:\c#\the_project\Project\obj\Debug\net8.0\refint\Project.dll
+F:\c#\the_project\Project\obj\Debug\net8.0\Project.pdb
+F:\c#\the_project\Project\obj\Debug\net8.0\Project.genruntimeconfig.cache
+F:\c#\the_project\Project\obj\Debug\net8.0\ref\Project.dll
+M:\the_project\Project\bin\Debug\net8.0\Project.exe
+M:\the_project\Project\bin\Debug\net8.0\Project.deps.json
+M:\the_project\Project\bin\Debug\net8.0\Project.runtimeconfig.json
+M:\the_project\Project\bin\Debug\net8.0\Project.dll
+M:\the_project\Project\bin\Debug\net8.0\Project.pdb
+M:\the_project\Project\bin\Debug\net8.0\Azure.Core.dll
+M:\the_project\Project\bin\Debug\net8.0\Azure.Identity.dll
+M:\the_project\Project\bin\Debug\net8.0\Humanizer.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+M:\the_project\Project\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+M:\the_project\Project\bin\Debug\net8.0\Mono.TextTemplating.dll
+M:\the_project\Project\bin\Debug\net8.0\System.ClientModel.dll
+M:\the_project\Project\bin\Debug\net8.0\System.CodeDom.dll
+M:\the_project\Project\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+M:\the_project\Project\bin\Debug\net8.0\System.Composition.Convention.dll
+M:\the_project\Project\bin\Debug\net8.0\System.Composition.Hosting.dll
+M:\the_project\Project\bin\Debug\net8.0\System.Composition.Runtime.dll
+M:\the_project\Project\bin\Debug\net8.0\System.Composition.TypedParts.dll
+M:\the_project\Project\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+M:\the_project\Project\bin\Debug\net8.0\System.Drawing.Common.dll
+M:\the_project\Project\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+M:\the_project\Project\bin\Debug\net8.0\System.IO.Pipelines.dll
+M:\the_project\Project\bin\Debug\net8.0\System.Memory.Data.dll
+M:\the_project\Project\bin\Debug\net8.0\System.Runtime.Caching.dll
+M:\the_project\Project\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+M:\the_project\Project\bin\Debug\net8.0\System.Security.Permissions.dll
+M:\the_project\Project\bin\Debug\net8.0\System.Windows.Extensions.dll
+M:\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+M:\the_project\Project\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+M:\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+M:\the_project\Project\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+M:\the_project\Project\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+M:\the_project\Project\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+M:\the_project\Project\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+M:\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+M:\the_project\Project\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+M:\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+M:\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+M:\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+M:\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+M:\the_project\Project\bin\Debug\net8.0\Bl.dll
+M:\the_project\Project\bin\Debug\net8.0\Dal.dll
+M:\the_project\Project\bin\Debug\net8.0\Bl.pdb
+M:\the_project\Project\bin\Debug\net8.0\Dal.pdb
+M:\the_project\Project\obj\Debug\net8.0\Project.csproj.AssemblyReference.cache
+M:\the_project\Project\obj\Debug\net8.0\Project.GeneratedMSBuildEditorConfig.editorconfig
+M:\the_project\Project\obj\Debug\net8.0\Project.AssemblyInfoInputs.cache
+M:\the_project\Project\obj\Debug\net8.0\Project.AssemblyInfo.cs
+M:\the_project\Project\obj\Debug\net8.0\Project.csproj.CoreCompileInputs.cache
+M:\the_project\Project\obj\Debug\net8.0\Project.csproj.Up2Date
+M:\the_project\Project\obj\Debug\net8.0\Project.dll
+M:\the_project\Project\obj\Debug\net8.0\refint\Project.dll
+M:\the_project\Project\obj\Debug\net8.0\Project.pdb
+M:\the_project\Project\obj\Debug\net8.0\Project.genruntimeconfig.cache
+M:\the_project\Project\obj\Debug\net8.0\ref\Project.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Project.exe
+E:\c#\the_project\Project\bin\Debug\net8.0\Project.deps.json
+E:\c#\the_project\Project\bin\Debug\net8.0\Project.runtimeconfig.json
+E:\c#\the_project\Project\bin\Debug\net8.0\Project.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Project.pdb
+E:\c#\the_project\Project\bin\Debug\net8.0\Azure.Core.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Azure.Identity.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Humanizer.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.ClientModel.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.CodeDom.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.IO.Pipelines.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.Memory.Data.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Bl.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Dal.dll
+E:\c#\the_project\Project\bin\Debug\net8.0\Bl.pdb
+E:\c#\the_project\Project\bin\Debug\net8.0\Dal.pdb
+E:\c#\the_project\Project\obj\Debug\net8.0\Project.csproj.AssemblyReference.cache
+E:\c#\the_project\Project\obj\Debug\net8.0\Project.GeneratedMSBuildEditorConfig.editorconfig
+E:\c#\the_project\Project\obj\Debug\net8.0\Project.AssemblyInfoInputs.cache
+E:\c#\the_project\Project\obj\Debug\net8.0\Project.AssemblyInfo.cs
+E:\c#\the_project\Project\obj\Debug\net8.0\Project.csproj.CoreCompileInputs.cache
+E:\c#\the_project\Project\obj\Debug\net8.0\Project.csproj.Up2Date
+E:\c#\the_project\Project\obj\Debug\net8.0\Project.dll
+E:\c#\the_project\Project\obj\Debug\net8.0\refint\Project.dll
+E:\c#\the_project\Project\obj\Debug\net8.0\Project.pdb
+E:\c#\the_project\Project\obj\Debug\net8.0\Project.genruntimeconfig.cache
+E:\c#\the_project\Project\obj\Debug\net8.0\ref\Project.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Project.exe
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Project.deps.json
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Project.runtimeconfig.json
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Project.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Project.pdb
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Azure.Core.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Azure.Identity.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Humanizer.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Mono.TextTemplating.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.ClientModel.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.CodeDom.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.Composition.Convention.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.Composition.Hosting.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.Composition.Runtime.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.Composition.TypedParts.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.Drawing.Common.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.IO.Pipelines.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.Memory.Data.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.Runtime.Caching.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.Security.Permissions.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\System.Windows.Extensions.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Bl.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Dal.dll
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Bl.pdb
+G:\c#\‏‏the_project - עותק\Project\bin\Debug\net8.0\Dal.pdb
+G:\c#\‏‏the_project - עותק\Project\obj\Debug\net8.0\Project.csproj.AssemblyReference.cache
+G:\c#\‏‏the_project - עותק\Project\obj\Debug\net8.0\Project.GeneratedMSBuildEditorConfig.editorconfig
+G:\c#\‏‏the_project - עותק\Project\obj\Debug\net8.0\Project.AssemblyInfoInputs.cache
+G:\c#\‏‏the_project - עותק\Project\obj\Debug\net8.0\Project.AssemblyInfo.cs
+G:\c#\‏‏the_project - עותק\Project\obj\Debug\net8.0\Project.csproj.CoreCompileInputs.cache
+G:\c#\‏‏the_project - עותק\Project\obj\Debug\net8.0\Project.csproj.Up2Date
+G:\c#\‏‏the_project - עותק\Project\obj\Debug\net8.0\Project.dll
+G:\c#\‏‏the_project - עותק\Project\obj\Debug\net8.0\refint\Project.dll
+G:\c#\‏‏the_project - עותק\Project\obj\Debug\net8.0\Project.pdb
+G:\c#\‏‏the_project - עותק\Project\obj\Debug\net8.0\Project.genruntimeconfig.cache
+G:\c#\‏‏the_project - עותק\Project\obj\Debug\net8.0\ref\Project.dll

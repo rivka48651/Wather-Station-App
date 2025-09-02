@@ -1,0 +1,315 @@
+M:\the_project\Server\bin\Debug\net8.0\appsettings.Development.json
+M:\the_project\Server\bin\Debug\net8.0\appsettings.json
+M:\the_project\Server\bin\Debug\net8.0\Server.exe
+M:\the_project\Server\bin\Debug\net8.0\Server.deps.json
+M:\the_project\Server\bin\Debug\net8.0\Server.runtimeconfig.json
+M:\the_project\Server\bin\Debug\net8.0\Server.dll
+M:\the_project\Server\bin\Debug\net8.0\Server.pdb
+M:\the_project\Server\bin\Debug\net8.0\Microsoft.OpenApi.dll
+M:\the_project\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+M:\the_project\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+M:\the_project\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+M:\the_project\Server\obj\Debug\net8.0\Server.csproj.AssemblyReference.cache
+M:\the_project\Server\obj\Debug\net8.0\Server.GeneratedMSBuildEditorConfig.editorconfig
+M:\the_project\Server\obj\Debug\net8.0\Server.AssemblyInfoInputs.cache
+M:\the_project\Server\obj\Debug\net8.0\Server.AssemblyInfo.cs
+M:\the_project\Server\obj\Debug\net8.0\Server.csproj.CoreCompileInputs.cache
+M:\the_project\Server\obj\Debug\net8.0\Server.MvcApplicationPartsAssemblyInfo.cs
+M:\the_project\Server\obj\Debug\net8.0\Server.MvcApplicationPartsAssemblyInfo.cache
+M:\the_project\Server\obj\Debug\net8.0\staticwebassets.build.json
+M:\the_project\Server\obj\Debug\net8.0\staticwebassets.development.json
+M:\the_project\Server\obj\Debug\net8.0\staticwebassets\msbuild.Server.Microsoft.AspNetCore.StaticWebAssets.props
+M:\the_project\Server\obj\Debug\net8.0\staticwebassets\msbuild.build.Server.props
+M:\the_project\Server\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Server.props
+M:\the_project\Server\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Server.props
+M:\the_project\Server\obj\Debug\net8.0\staticwebassets.pack.json
+M:\the_project\Server\obj\Debug\net8.0\scopedcss\bundle\Server.styles.css
+M:\the_project\Server\obj\Debug\net8.0\Server.csproj.Up2Date
+M:\the_project\Server\obj\Debug\net8.0\Server.dll
+M:\the_project\Server\obj\Debug\net8.0\refint\Server.dll
+M:\the_project\Server\obj\Debug\net8.0\Server.pdb
+M:\the_project\Server\obj\Debug\net8.0\Server.genruntimeconfig.cache
+M:\the_project\Server\obj\Debug\net8.0\ref\Server.dll
+F:\c#\the_project\Server\bin\Debug\net8.0\appsettings.Development.json
+F:\c#\the_project\Server\bin\Debug\net8.0\appsettings.json
+F:\c#\the_project\Server\bin\Debug\net8.0\Server.exe
+F:\c#\the_project\Server\bin\Debug\net8.0\Server.deps.json
+F:\c#\the_project\Server\bin\Debug\net8.0\Server.runtimeconfig.json
+F:\c#\the_project\Server\bin\Debug\net8.0\Server.dll
+F:\c#\the_project\Server\bin\Debug\net8.0\Server.pdb
+F:\c#\the_project\Server\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\c#\the_project\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\c#\the_project\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\c#\the_project\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\c#\the_project\Server\obj\Debug\net8.0\Server.csproj.AssemblyReference.cache
+F:\c#\the_project\Server\obj\Debug\net8.0\Server.GeneratedMSBuildEditorConfig.editorconfig
+F:\c#\the_project\Server\obj\Debug\net8.0\Server.AssemblyInfoInputs.cache
+F:\c#\the_project\Server\obj\Debug\net8.0\Server.AssemblyInfo.cs
+F:\c#\the_project\Server\obj\Debug\net8.0\Server.csproj.CoreCompileInputs.cache
+F:\c#\the_project\Server\obj\Debug\net8.0\Server.MvcApplicationPartsAssemblyInfo.cs
+F:\c#\the_project\Server\obj\Debug\net8.0\Server.MvcApplicationPartsAssemblyInfo.cache
+F:\c#\the_project\Server\obj\Debug\net8.0\staticwebassets.build.json
+F:\c#\the_project\Server\obj\Debug\net8.0\staticwebassets.development.json
+F:\c#\the_project\Server\obj\Debug\net8.0\staticwebassets\msbuild.Server.Microsoft.AspNetCore.StaticWebAssets.props
+F:\c#\the_project\Server\obj\Debug\net8.0\staticwebassets\msbuild.build.Server.props
+F:\c#\the_project\Server\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Server.props
+F:\c#\the_project\Server\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Server.props
+F:\c#\the_project\Server\obj\Debug\net8.0\staticwebassets.pack.json
+F:\c#\the_project\Server\obj\Debug\net8.0\scopedcss\bundle\Server.styles.css
+F:\c#\the_project\Server\obj\Debug\net8.0\Server.csproj.Up2Date
+F:\c#\the_project\Server\obj\Debug\net8.0\Server.dll
+F:\c#\the_project\Server\obj\Debug\net8.0\refint\Server.dll
+F:\c#\the_project\Server\obj\Debug\net8.0\Server.pdb
+F:\c#\the_project\Server\obj\Debug\net8.0\Server.genruntimeconfig.cache
+F:\c#\the_project\Server\obj\Debug\net8.0\ref\Server.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\appsettings.Development.json
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\appsettings.json
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Server.exe
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Server.deps.json
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Server.runtimeconfig.json
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Server.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Server.pdb
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Azure.Core.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Azure.Identity.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.OpenApi.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.ClientModel.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.Drawing.Common.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.Memory.Data.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.Runtime.Caching.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.Security.Permissions.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.Windows.Extensions.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Bl.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Dal.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Bl.pdb
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Dal.pdb
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.csproj.AssemblyReference.cache
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.GeneratedMSBuildEditorConfig.editorconfig
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.AssemblyInfoInputs.cache
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.AssemblyInfo.cs
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.csproj.CoreCompileInputs.cache
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.MvcApplicationPartsAssemblyInfo.cs
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.MvcApplicationPartsAssemblyInfo.cache
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\scopedcss\bundle\Server.styles.css
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets.build.json
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets.development.json
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets\msbuild.Server.Microsoft.AspNetCore.StaticWebAssets.props
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets\msbuild.build.Server.props
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Server.props
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Server.props
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets.pack.json
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.csproj.Up2Date
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.dll
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\refint\Server.dll
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.pdb
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.genruntimeconfig.cache
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\ref\Server.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\appsettings.Development.json
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\appsettings.json
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Server.exe
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Server.deps.json
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Server.runtimeconfig.json
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Server.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Server.pdb
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Azure.Core.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Azure.Identity.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.ClientModel.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.Memory.Data.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Bl.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Dal.dll
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Bl.pdb
+F:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Dal.pdb
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.csproj.AssemblyReference.cache
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.GeneratedMSBuildEditorConfig.editorconfig
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.AssemblyInfoInputs.cache
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.AssemblyInfo.cs
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.csproj.CoreCompileInputs.cache
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.MvcApplicationPartsAssemblyInfo.cs
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.MvcApplicationPartsAssemblyInfo.cache
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets.build.json
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets.development.json
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets\msbuild.Server.Microsoft.AspNetCore.StaticWebAssets.props
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets\msbuild.build.Server.props
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Server.props
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Server.props
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets.pack.json
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\scopedcss\bundle\Server.styles.css
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.csproj.Up2Date
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.dll
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\refint\Server.dll
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.pdb
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\Server.genruntimeconfig.cache
+F:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\ref\Server.dll
+G:\c#\‏‏the_project - עותק\Server\bin\Debug\net8.0\Server.staticwebassets.endpoints.json
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets\msbuild.Server.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+G:\c#\‏‏the_project - עותק\Server\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\Server.csproj.AssemblyReference.cache
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\Server.GeneratedMSBuildEditorConfig.editorconfig
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\Server.AssemblyInfoInputs.cache
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\Server.AssemblyInfo.cs
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\Server.csproj.CoreCompileInputs.cache
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\Server.MvcApplicationPartsAssemblyInfo.cs
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\Server.MvcApplicationPartsAssemblyInfo.cache
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\Server.dll
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\refint\Server.dll
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\Server.pdb
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\appsettings.Development.json
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\appsettings.json
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Server.staticwebassets.endpoints.json
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Server.exe
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Server.deps.json
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Server.runtimeconfig.json
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Server.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Server.pdb
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Azure.Core.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Azure.Identity.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.OpenApi.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\System.ClientModel.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\System.Drawing.Common.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\System.Memory.Data.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\System.Runtime.Caching.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\System.Security.Permissions.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\System.Windows.Extensions.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Bl.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Dal.dll
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Bl.pdb
+G:\c#\Meteorological_Service\Server\bin\Debug\net8.0\Dal.pdb
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\scopedcss\bundle\Server.styles.css
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\staticwebassets.build.json
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\staticwebassets.development.json
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\staticwebassets\msbuild.Server.Microsoft.AspNetCore.StaticWebAssets.props
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\staticwebassets\msbuild.Server.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\staticwebassets\msbuild.build.Server.props
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Server.props
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Server.props
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\staticwebassets.pack.json
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\Server.csproj.Up2Date
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\Server.genruntimeconfig.cache
+G:\c#\Meteorological_Service\Server\obj\Debug\net8.0\ref\Server.dll

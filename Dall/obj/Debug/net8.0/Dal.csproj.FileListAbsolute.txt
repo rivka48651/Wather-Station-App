@@ -1,0 +1,56 @@
+F:\c#\the_project\Dall\bin\Debug\net8.0\Dal.deps.json
+F:\c#\the_project\Dall\bin\Debug\net8.0\Dal.runtimeconfig.json
+F:\c#\the_project\Dall\bin\Debug\net8.0\Dal.dll
+F:\c#\the_project\Dall\bin\Debug\net8.0\Dal.pdb
+F:\c#\the_project\Dall\obj\Debug\net8.0\Dal.csproj.AssemblyReference.cache
+F:\c#\the_project\Dall\obj\Debug\net8.0\Dal.GeneratedMSBuildEditorConfig.editorconfig
+F:\c#\the_project\Dall\obj\Debug\net8.0\Dal.AssemblyInfoInputs.cache
+F:\c#\the_project\Dall\obj\Debug\net8.0\Dal.AssemblyInfo.cs
+F:\c#\the_project\Dall\obj\Debug\net8.0\Dal.csproj.CoreCompileInputs.cache
+F:\c#\the_project\Dall\obj\Debug\net8.0\Dal.dll
+F:\c#\the_project\Dall\obj\Debug\net8.0\refint\Dal.dll
+F:\c#\the_project\Dall\obj\Debug\net8.0\Dal.pdb
+F:\c#\the_project\Dall\obj\Debug\net8.0\Dal.genruntimeconfig.cache
+F:\c#\the_project\Dall\obj\Debug\net8.0\ref\Dal.dll
+G:\c#\‏‏the_project - עותק\Dall\bin\Debug\net8.0\Dal.deps.json
+G:\c#\‏‏the_project - עותק\Dall\bin\Debug\net8.0\Dal.runtimeconfig.json
+G:\c#\‏‏the_project - עותק\Dall\bin\Debug\net8.0\Dal.dll
+G:\c#\‏‏the_project - עותק\Dall\bin\Debug\net8.0\Dal.pdb
+G:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.csproj.AssemblyReference.cache
+G:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.GeneratedMSBuildEditorConfig.editorconfig
+G:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.AssemblyInfoInputs.cache
+G:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.AssemblyInfo.cs
+G:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.csproj.CoreCompileInputs.cache
+G:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.dll
+G:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\refint\Dal.dll
+G:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.pdb
+G:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.genruntimeconfig.cache
+G:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\ref\Dal.dll
+F:\c#\‏‏the_project - עותק\Dall\bin\Debug\net8.0\Dal.deps.json
+F:\c#\‏‏the_project - עותק\Dall\bin\Debug\net8.0\Dal.runtimeconfig.json
+F:\c#\‏‏the_project - עותק\Dall\bin\Debug\net8.0\Dal.dll
+F:\c#\‏‏the_project - עותק\Dall\bin\Debug\net8.0\Dal.pdb
+F:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.csproj.AssemblyReference.cache
+F:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.GeneratedMSBuildEditorConfig.editorconfig
+F:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.AssemblyInfoInputs.cache
+F:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.AssemblyInfo.cs
+F:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.csproj.CoreCompileInputs.cache
+F:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.dll
+F:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\refint\Dal.dll
+F:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.pdb
+F:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\Dal.genruntimeconfig.cache
+F:\c#\‏‏the_project - עותק\Dall\obj\Debug\net8.0\ref\Dal.dll
+G:\c#\Meteorological_Service\Dall\bin\Debug\net8.0\Dal.deps.json
+G:\c#\Meteorological_Service\Dall\bin\Debug\net8.0\Dal.runtimeconfig.json
+G:\c#\Meteorological_Service\Dall\bin\Debug\net8.0\Dal.dll
+G:\c#\Meteorological_Service\Dall\bin\Debug\net8.0\Dal.pdb
+G:\c#\Meteorological_Service\Dall\obj\Debug\net8.0\Dal.csproj.AssemblyReference.cache
+G:\c#\Meteorological_Service\Dall\obj\Debug\net8.0\Dal.GeneratedMSBuildEditorConfig.editorconfig
+G:\c#\Meteorological_Service\Dall\obj\Debug\net8.0\Dal.AssemblyInfoInputs.cache
+G:\c#\Meteorological_Service\Dall\obj\Debug\net8.0\Dal.AssemblyInfo.cs
+G:\c#\Meteorological_Service\Dall\obj\Debug\net8.0\Dal.csproj.CoreCompileInputs.cache
+G:\c#\Meteorological_Service\Dall\obj\Debug\net8.0\Dal.dll
+G:\c#\Meteorological_Service\Dall\obj\Debug\net8.0\refint\Dal.dll
+G:\c#\Meteorological_Service\Dall\obj\Debug\net8.0\Dal.pdb
+G:\c#\Meteorological_Service\Dall\obj\Debug\net8.0\Dal.genruntimeconfig.cache
+G:\c#\Meteorological_Service\Dall\obj\Debug\net8.0\ref\Dal.dll

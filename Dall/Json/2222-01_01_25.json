@@ -1,0 +1,20 @@
+ [
+      {
+        "Time": "08:00",
+        "Temperature": 15.5,
+        "Rain": 1,
+        "WindSpeed": 5.2
+      },
+      {
+        "Time": "09:00",
+        "Temperature": 16.0,
+        "Rain": 1,
+        "WindSpeed": 6.1
+      },
+      {
+        "Time": "10:00",
+        "Temperature": 17.2,
+        "Rain": 1,
+        "WindSpeed": 7.3
+      }
+    ]
